@@ -136,7 +136,7 @@ Deliberate trade-offs, not oversights:
 
 - Flutter SDK
 - Firebase project configured
-- A running API: the deployed one at `https://castrodev-api-ypjfqugura-ew.a.run.app`, or your own instance. Without `API_URL` the app falls back to `http://localhost:5166`
+- A running API: the deployed one at `https://castrodev-api-440067364782.europe-west1.run.app`, or your own instance. Without `API_URL` the app falls back to `http://localhost:5166`
 
 ### Installation
 
@@ -152,7 +152,7 @@ dart run build_runner build --delete-conflicting-outputs
 flutter gen-l10n
 
 # Run the app (pass the API URL; without it the app uses http://localhost:5166)
-flutter run --dart-define=API_URL=https://castrodev-api-ypjfqugura-ew.a.run.app
+flutter run --dart-define=API_URL=https://castrodev-api-440067364782.europe-west1.run.app
 
 # Run the tests
 flutter test
@@ -264,7 +264,7 @@ dart run build_runner build --delete-conflicting-outputs
 flutter gen-l10n
 
 # Ejecutar (pasa la URL de la API; sin ella la app usa http://localhost:5166)
-flutter run --dart-define=API_URL=https://castrodev-api-ypjfqugura-ew.a.run.app
+flutter run --dart-define=API_URL=https://castrodev-api-440067364782.europe-west1.run.app
 
 # Ejecutar los tests
 flutter test
